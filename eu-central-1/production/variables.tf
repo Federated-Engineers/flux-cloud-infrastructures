@@ -22,6 +22,11 @@ variable "project" {
   default     = "Federated-Engineers"
 }
 
+variable "image_tag" {
+  description = "Git commit SHA used as the ECR image tag"
+  type        = string
+}
+
 variable "production-vpc" {
   description = "Federated Engineers production VPC ID"
   type        = string
