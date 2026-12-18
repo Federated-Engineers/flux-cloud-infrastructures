@@ -10,7 +10,7 @@ resource "aws_ecs_task_definition" "flux_capital_grid_dbt" {
   container_definitions = jsonencode([
     {
       name      = "capital-grid-dbt"
-      image     = "${aws_ecr_repository.flux_capital_grid_dbt.repository_url}:${var.image_tag}"
+      image     = "${aws_ecr_repository.flux_capital_grid_dbt.repository_url}:latest"
       essential = true
 
       logConfiguration = {
